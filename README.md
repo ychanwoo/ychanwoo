@@ -2,13 +2,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=28&pause=1000&color=83C4D4&vCenter=true&width=600&height=100&lines=>_Hello,+I'm+ychanwoo;>_AI+/+Data+/+Frontend" alt="Typing SVG" />
 </a>
 
-## 🏃‍♂️Pacing myself, one commit at a time.
-
-I love the rhythm of running and the thrill of solving problems.
-<br />
- Continuously learning, trying new things, and enjoying every single step of the marathon called software development.
-
-<br />
+## 🧩 About Me
+AI & Big Data student at Soonchunhyang University, currently studying at CSUSM as an exchange student.  
+Interested in AI, machine learning, and data analysis, with experience building web applications.
 
 ### 🎓 Education & Awards
 
@@ -94,6 +90,5 @@ I love the rhythm of running and the thrill of solving problems.
 
 <br />
 
-### 📈 Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ychanwoo&bg_color=00000000&color=5c6575&line=20c997&point=20c997&area=true&hide_border=true&custom_title=ychanwoo%27s%20Contribution%20Graph" alt="ychanwoo's contribution graph" />
+### 🐍 Contribution Trail
+![Contribution Snake](https://raw.githubusercontent.com/ychanwoo/ychanwoo/output/github-contribution-grid-snake.svg)
